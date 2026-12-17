@@ -1,0 +1,9 @@
+- Array:
+- Pointers:
+- Pointers conventions:
+- Calling conventions:
+- Module:
+- Pairs (Example):
+- Circular shift:
+- Space allocations:
+- Proponents:
