@@ -4,16 +4,12 @@
 This module consists of a number of functions or subroutines which provide means by which the user of the module may call on it.
 The function call: CHAR(r,w,c) - Will have as value an integer representing the Cth character in the Rth line, Wth word.
 
-```Line 1: Hello world, Line 2: I love programming, Line 3: Learning C. -> This module allows access to this information via functions, Without the program using it needing to know how the information is actually stored. The fucntion CHAR(r,w,c) takes 3 parameters: -> r = row, w = word number within the row, c = position of the character within the word.
-
-```
+`Line 1: Hello world, Line 2: I love programming, Line 3: Learning C. -> This module allows access to this information via functions, Without the program using it needing to know how the information is actually stored. The fucntion CHAR(r,w,c) takes 3 parameters: -> r = row, w = word number within the row, c = position of the character within the word.`
 
 i.e: Hello world -> Assume the numbering starts from 1. r = 1 -> the first row, w = 2 -> the 2nd word ("world"), c = 3 -> the third character in the word "world", i.e., "r".
 So: CHAR(1,2,3) = will return the numerical value of the char 'r'.
 
-```Why does the function return an Integer rather than a Character?: Characters are represented by numbers: For example, according to ASCII: A = 65, B = 66, a = 97, r = 114. Therefore, in our case: int result = CHAR(1,2,3); the value of result will be '114'.
-
-```
+`Why does the function return an Integer rather than a Character?: Characters are represented by numbers: For example, according to ASCII: A = 65, B = 66, a = 97, r = 114. Therefore, in our case: int result = CHAR(1,2,3); the value of result will be '114'.`
 
 The concept behind the modularization here:
 Instead of every program having to manage the following on its own:
