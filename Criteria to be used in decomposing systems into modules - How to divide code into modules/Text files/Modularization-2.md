@@ -34,3 +34,25 @@ A precise specification of a similar module has been given in [3]&[8] `todo: rep
 
 -Module 2: INPUT:
 This module reads the original lines from the input media and calls the line storage module to have them stored internally.
+
+-Module 3: Circular Shifter:
+The principal functions provided by this module are analogs of functions provided in _module 1_. The module creates the impression that we have created a line holder containing not all of the lines but all of the circular shifts of the lines.
+Thus the function call CSCHAR(l,w,c) provides the value representing the Cth character in the Wth word of the Lth circular shift.
+It is specified that:
+
+1. if i < j -> the shifts of line i precede the shifts of line j,
+2. for reach line the first shift is the original line, the second shift is obtained by making a one-word rotation to the first shift, etc.
+
+A function CSSETUP is provided which must be callled before the other functions have their specified values. For a more precise specification of such a module see [8] `todo: replace [8] for the actual module's name`
+
+-Module 4: Alphabetizer:
+This module consists principally of two functions:
+
+1. ALPH - must be called before the other will have a defined value.
+2. ITH - will serve as an index ITH(i). will give the index of the circular shift which comes Ith in the alphabetical ordering. Formal definitions of these functions are given [8] `todo: replace [8]`
+
+-Module 5: Output:
+This module will give the desired printing of set of lines or circular shifts.
+
+-Module 6: Master control:
+Similar in function to the modularization above.

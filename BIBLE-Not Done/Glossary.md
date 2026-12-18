@@ -5,5 +5,26 @@
 - Module:
 - Pairs (Example):
 - Circular shift:
+  -> Circular shifter:
 - Space allocations:
 - Proponents:
+- PERT: [\BIBLE\PERT.MD]
+- A priori:
+- Heat map:
+- Isarithmic map:
+
+- Trivariate:
+  Adjective- Trivariate (Mathematics) having or involving exactly three variables.
+  Etymology- Tri+variate
+
+  # Used:
+
+  1.Statistics&Modeling: Analayizing three measurements or outcomes together for each observation (i.e. test scores across verbal, math, and spatial subtests.) [in repo context: \BIBLE\PERT.md]
+
+  2.Data visualization: Plotting three related dimensions at once, Such as a _trivariate choropleth_ / _ternary diagram_ where three proportions add up to 100%
+
+- Choropleth map:
+  'Area,region' + 'multitude' -> Is a type of statistical _thematic map_ that uses pseudocolour, meaning color corresponding with an aggregate summary of geographic characteristic within spatial enumeration units, such as population densitiy or per-capita income.
+  Choropleth maps provide an easy way to visualize how a variable varies across a geographic area or show the level of variability within a region.
+  (A heatmap or isarithmic map is similar but uses regions drawn according to the pattern of the variable, rather than a priori geographic areas of choropleth maps).
+  The choropleth is likely the most common type of thematic map because published statistical data (from gov/other resources) is generally aggregated into well-known geographic units (such as countries, states, provinces, and counties) and thus they're relatively easy to create using GIS (_Geographic information system_) spreadsheets or other software tools. [https://en.wikipedia.org/wiki/Choropleth_map]
