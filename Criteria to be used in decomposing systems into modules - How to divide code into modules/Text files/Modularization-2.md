@@ -21,8 +21,8 @@ Instead of every program having to manage the following on its own:
 
 -> We create a single module responsible for all these operations.
 Another program simply calls it: CHAR(1,2,3);
-_And it doesn't need to know how the module works behind the scenes._
-This is called _Abstraction_: we expose the actions the user can perform, while hiding the internal implementation.
+***And it doesn't need to know how the module works behind the scenes.***
+This is called ***Abstraction***: we expose the actions the user can perform, while hiding the internal implementation.
 
 A call such as SETCHAR(r,w,c,d) will cause the Cth character in the Wth word of the Rth line to be the character represented by d (i.e. CHAR(r,w,c) = d).
 WORDS(r) returns as value the number of words in line r.
@@ -36,7 +36,7 @@ A precise specification of a similar module has been given in [3]&[8] `todo: rep
 This module reads the original lines from the input media and calls the line storage module to have them stored internally.
 
 -Module 3: Circular Shifter:
-The principal functions provided by this module are analogs of functions provided in _module 1_. The module creates the impression that we have created a line holder containing not all of the lines but all of the circular shifts of the lines.
+The principal functions provided by this module are analogs of functions provided in ***module 1***. The module creates the impression that we have created a line holder containing not all of the lines but all of the circular shifts of the lines.
 Thus the function call CSCHAR(l,w,c) provides the value representing the Cth character in the Wth word of the Lth circular shift.
 It is specified that:
 
@@ -55,4 +55,4 @@ This module consists principally of two functions:
 This module will give the desired printing of set of lines or circular shifts.
 
 -Module 6: Master control:
-Similar in function to the modularization above.
+Similar in function to the modularization above. `todo: add reference& points`
