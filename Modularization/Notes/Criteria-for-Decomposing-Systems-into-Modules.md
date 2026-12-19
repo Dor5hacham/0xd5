@@ -1,6 +1,6 @@
 Status: draft
 
-`For terms: Check - BIBLE/Glossary.md`
+`For terms: Check - Reference/Glossary.md`
 
 # Intro:
 
