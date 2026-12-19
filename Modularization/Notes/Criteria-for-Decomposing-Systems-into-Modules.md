@@ -1,3 +1,5 @@
+Status: draft
+
 `For terms: Check - BIBLE/Glossary.md`
 
 # Intro:
