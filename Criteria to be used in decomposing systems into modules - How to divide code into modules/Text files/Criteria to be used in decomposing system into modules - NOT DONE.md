@@ -39,3 +39,16 @@ Both will reduce the programming to the relatively independent programming of a 
    The discussion is about two different ways of cutting up what ***may*** be the same object.
 - A system built according to decomposition 1 could conceivably be *identical after assembly* to one built according to decomposition 2.
 -> The difference between the two alternatives are in the way that they are divided into the work assignments, and the interfaces between modules. The algorithms used in both cases *might* be identical.
+
+The systems are substantially different even if identical in the runnable representation.
+This is possible because the runnable representation are used for changing, documenting, understanding, etc. 
+The two system will not be identical in those other representations.
+
+***Changeability:***
+There are a number of design decisions which are questionable and likely to change under many circumstances. 
+   *Partial list:*
+   1. Input format
+   2. The decision to have all lines stored in core. (impractical to keep all lines in at any one time).
+   3. The decision to pack the characters four to a word. (in cases where we are working with small amounts of data it may prove undesireable to pack the characters; time will be saved by a character per word layout. In other cases we may pack, but in a different format.)
+   4. THe decision to make an index for the circular shifts rather than actually store them as such. Again for a small index or a large core, writing them out may be the preferable approach. Alternatively, we may choose to prepare nothing during CSSETUP. All computation could be done during the calls on the other functions such as CSCHAR.
+   5. The decision to aplhabetize the list once, rather than either (a) - search for each item when needed or (b) - partially alphabetize as is done in Hoare's find <!-- Add reference point --> . In a number of circumstances it would be advantageous to distribute the computation involved in alphabetization over the time required to produce the index.
