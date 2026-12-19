@@ -25,3 +25,5 @@ A designer who is familiar with such patterns can apply them immidiately to desi
 	The consequences for software often concern *space and time trade-offs*. 
 	Since reuse is often a factor in object-oriented designs, the consequences of a pattern include its impact on a system's flexibility, extensibility, or portability. 
 	-> Listing these explicitly helps understand and evaluate them. 
+
+	

@@ -30,7 +30,7 @@ WORDS(r) returns as value the number of words in line r.
 There are certain restrictions in the way that these routines may be called; if these restrictions are violated the routines "trap" to an error-handling subroutine which is to be provided by the users of the routine.
 Additional routines are available which reveal to the called the number of words in any line, the number of lines currently stored, and the number of characters in any word.
 Functions DELINE and DELWRD are provided to delete portions of lines which have already been sotred.
-A precise specification of a similar module has been given in [3]&[8] `todo: replace [3]&[8] and add example and explaination`
+A precise specification of a similar module has been given in [3]&[8] <!--todo: replace [3]&[8] and add example and explaination -->
 
 -Module 2: INPUT:
 This module reads the original lines from the input media and calls the line storage module to have them stored internally.
@@ -43,16 +43,16 @@ It is specified that:
 1. if i < j -> the shifts of line i precede the shifts of line j,
 2. for reach line the first shift is the original line, the second shift is obtained by making a one-word rotation to the first shift, etc.
 
-A function CSSETUP is provided which must be callled before the other functions have their specified values. For a more precise specification of such a module see [8] `todo: replace [8] for the actual module's name`
+A function CSSETUP is provided which must be callled before the other functions have their specified values. For a more precise specification of such a module see [8] <!-- todo: replace [8] for the actual module's name`--> 
 
 -Module 4: Alphabetizer:
 This module consists principally of two functions:
 
 1. ALPH - must be called before the other will have a defined value.
-2. ITH - will serve as an index ITH(i). will give the index of the circular shift which comes Ith in the alphabetical ordering. Formal definitions of these functions are given [8] `todo: replace [8]`
+2. ITH - will serve as an index ITH(i). will give the index of the circular shift which comes Ith in the alphabetical ordering. Formal definitions of these functions are given [8] <!-- todo: replace [8] --> 
 
 -Module 5: Output:
 This module will give the desired printing of set of lines or circular shifts.
 
 -Module 6: Master control:
-Similar in function to the modularization above. `todo: add reference& points`
+Similar in function to the modularization above. <!-- todo: add reference& points --> 

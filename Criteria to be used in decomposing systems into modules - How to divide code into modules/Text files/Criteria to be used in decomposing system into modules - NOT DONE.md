@@ -33,7 +33,7 @@ Quite different decisions are included for each alternative, but in all cases th
 
 ***General:***
 
-- Both schemes will work. - The first is quite conventional; The second has been used successfully in a class project [7] `todo:replace [7] with a reference point`.
+- Both schemes will work. - The first is quite conventional; The second has been used successfully in a class project [7] <!-- todo:replace [7] with a reference point --> 
 Both will reduce the programming to the relatively independent programming of a number of small & manageable programs.
    Note first that the two decompositions may share all data representations and access methods.
    The discussion is about two different ways of cutting up what ***may*** be the same object.
