@@ -1,3 +1,378 @@
-Parameter:
-Declaration:
-Parameter declaration:
+C language bible: - Terminology:
+1. Fundamental Data Types
+- char
+- signed char
+- unsigned char
+- short
+- short int
+- signed short int
+- unsigned short int
+- int
+- signed int
+- unsigned int
+- long
+- long int
+- signed long int
+- unsigned long int
+- long long
+- long long int
+- signed long long int
+- unsigned long long int
+- float
+- double
+- long double
+- _Bool
+- void
+2. Type Modifiers
+- signed
+- unsigned
+- short
+- long
+3. Type Qualifiers
+- const
+- volatile
+- restrict
+- _Atomic
+4. Derived Types
+- Array
+- Pointer
+- Function Type
+- Function Pointer
+- Pointer to Pointer
+- Pointer to Array
+- Array of Pointers
+- Pointer to Function
+- Function Returning Pointer
+- Multidimensional Array
+- Variable Length Array (VLA)
+5. User-Defined Types
+- struct
+- union
+- enum
+- typedef
+- Structure Member
+- Union Member
+- Enumeration Constant
+- Type Alias
+6. Storage-Class Specifiers
+- auto
+- register
+- static
+- extern
+- typedef
+- _Thread_local
+- thread_local
+7. Function Specifiers
+- inline
+- _Noreturn
+8. Operators
+- Arithmetic Operators
+- Addition Operator (+)
+- Subtraction Operator (-)
+- Multiplication Operator (*)
+- Division Operator (/)
+- Modulo Operator (%)
+- Assignment Operators
+- Simple Assignment (=)
+- Compound Assignment Operators
+- Relational Operators
+- Equality Operators
+- Logical Operators
+- Logical AND (&&)
+- Logical OR (||)
+- Logical NOT (!)
+- Bitwise Operators
+- Bitwise AND (&)
+- Bitwise OR (|)
+- Bitwise XOR (^)
+- Bitwise NOT (~)
+- Left Shift (<<)
+- Right Shift (>>)
+- Increment Operator (++)
+- Decrement Operator (--)
+- Conditional Operator (?:)
+- sizeof Operator
+- Comma Operator
+- Address-of Operator (&)
+- Dereference Operator (*)
+- Member Access Operator (.)
+- Pointer Member Access Operator (->)
+- Subscript Operator ([])
+- Function Call Operator (())
+- Type Cast Operator
+9. Control Flow
+- if
+- else
+- switch
+- case
+- default
+- for
+- while
+- do
+- break
+- continue
+- goto
+- return
+10. C23 Additional Keywords
+- _Alignas
+- _Alignof
+- alignas
+- alignof
+- bool
+- constexpr
+- false
+- nullptr
+- static_assert
+- true
+- typeof
+- typeof_unqual
+- _BitInt
+11. Standard Library Types
+- size_t
+- ptrdiff_t
+- wchar_t
+- char8_t
+- char16_t
+- char32_t
+- int8_t
+- int16_t
+- int32_t
+- int64_t
+- uint8_t
+- uint16_t
+- uint32_t
+- uint64_t
+- int_leastN_t
+- uint_leastN_t
+- int_fastN_t
+- uint_fastN_t
+- intmax_t
+- uintmax_t
+12. Standard Library Headers
+- <stdio.h>
+- <stdlib.h>
+- <string.h>
+- <stdint.h>
+- <stddef.h>
+- <stdbool.h>
+- <limits.h>
+- <float.h>
+- <math.h>
+- <ctype.h>
+- <time.h>
+- <assert.h>
+- <errno.h>
+- <signal.h>
+- <locale.h>
+- <setjmp.h>
+- <stdarg.h>
+- <wchar.h>
+- <wctype.h>
+- <inttypes.h>
+- <complex.h>
+- <fenv.h>
+- <stdalign.h>
+- <stdatomic.h>
+- <threads.h>
+- <uchar.h>
+13. Core Programming Concepts
+- Identifier
+- Keyword
+- Variable
+- Constant
+- Literal
+- Declaration
+- Definition
+- Initialization
+- Assignment
+- Expression
+- Statement
+- Block
+- Scope
+- Lifetime
+- Linkage
+- Translation Unit
+- Preprocessor
+- Macro
+- Header File
+- Source File
+- Compilation
+- Linking
+- Execution
+- Undefined Behavior
+- Implementation-Defined Behavior
+- Unspecified Behavior
+14. Functions and Parameters
+- Function
+- Function Declaration
+- Function Definition
+- Function Prototype
+- Function Call
+- Function Body
+- Function Name
+- Return Type
+- Return Value
+- Parameter
+- Parameter Declaration
+- Parameter List
+- Formal Parameter
+- Argument
+- Argument List
+- Actual Argument
+- Actual Parameter
+- Function Signature
+- Function Scope
+- Recursion
+- Recursive Function
+- Variadic Function
+- Variadic Arguments
+- main() Function
+- Command-Line Arguments
+- argc
+- argv
+15. Memory Management
+- Stack
+- Heap
+- Static Storage
+- Automatic Storage
+- Dynamic Allocation
+- malloc
+- calloc
+- realloc
+- free
+- Memory Leak
+- Dangling Pointer
+- Null Pointer
+- Null Pointer Constant
+- Wild Pointer
+- Buffer Overflow
+- Memory Alignment
+- Object Representation
+- Object Lifetime
+- Storage Duration
+- Memory Address
+- Memory Allocation
+- Memory Deallocation
+- Shallow Copy
+- Deep Copy
+16. Preprocessor Directives
+- #include
+- #define
+- #undef
+- #if
+- #ifdef
+- #ifndef
+- #elif
+- #else
+- #endif
+- #error
+- #pragma
+- #line
+17. Arrays and Strings
+- Array
+- Array Element
+- Array Index
+- Array Size
+- Array Length
+- Array Initialization
+- Multidimensional Array
+- Character Array
+- String
+- Null Terminator
+- String Literal
+- String Length
+- String Copy
+- String Concatenation
+- String Comparison
+- String Manipulation
+18. Pointers
+- Pointer
+- Pointer Variable
+- Pointer Declaration
+- Pointer Initialization
+- Pointer Arithmetic
+- Pointer Dereferencing
+- Address-of Operator
+- Null Pointer
+- Void Pointer
+- Generic Pointer
+- Double Pointer
+- Function Pointer
+- Constant Pointer
+- Pointer to Constant
+- Constant Pointer to Constant
+- Dangling Pointer
+- Pointer Aliasing
+- Pointer Arithmetic
+- Pointer Compatibility
+19. Input and Output
+- Standard Input (stdin)
+- Standard Output (stdout)
+- Standard Error (stderr)
+- Formatted Input
+- Formatted Output
+- printf
+- scanf
+- getchar
+- putchar
+- fgets
+- puts
+- fputs
+- File Stream
+- File Pointer
+- File Opening
+- File Closing
+- File Reading
+- File Writing
+- File Position
+- End-of-File (EOF)
+20. Compilation and Build Process
+- Preprocessing
+- Compilation
+- Assembly
+- Linking
+- Executable
+- Object File
+- Source Code
+- Object Code
+- Machine Code
+- Compiler
+- Linker
+- Assembler
+- Static Library
+- Dynamic Library
+- Shared Library
+- Compiler Flags
+- Compiler Warning
+- Compiler Error
+- Debug Build
+- Release Build
+- Build System
+21. Additional Language Concepts
+- Integer Promotion
+- Integer Conversion
+- Type Conversion
+- Implicit Conversion
+- Explicit Conversion
+- Type Casting
+- Usual Arithmetic Conversions
+- Operator Precedence
+- Operator Associativity
+- Sequence Point
+- Evaluation Order
+- Integer Overflow
+- Floating-Point Precision
+- Signedness
+- Alignment
+- Padding
+- Endianness
+- Bit Field
+- Flexible Array Member
+- Compound Literal
+- Designated Initializer
+- Static Assertion
+- Generic Selection
+- Atomic Operation
+- Thread
+- Thread Safety
+- Data Race
