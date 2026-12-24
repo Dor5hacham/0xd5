@@ -7,7 +7,7 @@ The first program to write is the same for all languages:
 This is a big hurdle; to leap over it you have to be able to create the program text somewhere compiles it succesfully, load it, run it, and find out where your output went. (With these mechanical details mastered, everything else is comparatively easy.)
 
 In C, the program to print "hello, world" is:
-```C
+```c
 #include <stdio.h>
 main()
 {
@@ -27,7 +27,7 @@ In modern C (C99 and later), functions MUST HAVE an explicitly declared return t
 Modern C doesn't.
 
 Fix: 
-```C
+```c
 #include <stdio.h>
 int main(void)
 { 
@@ -50,7 +50,9 @@ Expected output:
 
 ### C knowledge:
 Lets breakdown the declaration:
-```C int main(void)```
+```c
+int main(void)
+```
 Components and meaning:
 int - Return the type of the function.
 main - Program's Entry-point function.
@@ -83,8 +85,23 @@ Q6: Can we *omit* return 0?
 A: Yes! in C99 (1999) and later, reaching the closing brace of main automatically returns 0.
 
 Q7: Is this valid C?
-A: ```C #include <stdio.h> int main(void) {printf (hello, world\n);}``` - Yes. it is valid C99 and later.
+A: 
+```c
+#include <stdio.h>
+int main(void) {
+  printf (hello, world\n);
+  }
+```
+- Yes. it is valid C99 and later.
 
 Q8: What is the recommended version?
-A: ```C #include <stdio.h> int main(void) {printf (hello, world\n); return 0;}```
+A:
+```c
+#include <stdio.h>
+int main(void) {
+  printf (hello, world\n
+  );
+   return 0;
+   }
+```
 both versions (Q7&Q8) will work, The return makes it explicit.
