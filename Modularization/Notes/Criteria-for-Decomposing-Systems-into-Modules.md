@@ -54,3 +54,15 @@ There are a number of design decisions which are questionable and likely to chan
    3. The decision to pack the characters four to a word. (in cases where we are working with small amounts of data it may prove undesireable to pack the characters; time will be saved by a character per word layout. In other cases we may pack, but in a different format.)
    4. THe decision to make an index for the circular shifts rather than actually store them as such. Again for a small index or a large core, writing them out may be the preferable approach. Alternatively, we may choose to prepare nothing during CSSETUP. All computation could be done during the calls on the other functions such as CSCHAR.
    5. The decision to aplhabetize the list once, rather than either (a) - search for each item when needed or (b) - partially alphabetize as is done in Hoare's find <!-- Add reference point --> . In a number of circumstances it would be advantageous to distribute the computation involved in alphabetization over the time required to produce the index.
+
+By looking at these changes we can see the differences between the two modularizations. the first change is confined to one module in both decompositions the second change would result in changes in every module! 
+The same is true of the third change. In the first decomposition the format of the line storage in core must be used by all of the programs.
+In the second decomposition the story is entirely different - Knowledge of the exact way that the lines are stored is entirely hidden from all but module.
+   1. Any change in the manner of storage can be confined to that module! 
+In some version of this system there was an additional module in the decomposition [specified in [3] <!--todo:add reference point-->] was used within the line storage module. 
+-> This fact was completely invisible to the rest of the system.
+- The forth change is confined to be the circular shift module in the second decomposition, but in the first decomposition the alphabetizer and the output routines will also know of the change.
+- The fifth change will also prove difficult in the first decomposition. 
+The output module will expect the index to have been completed before it began.
+The alphabetizer module in the second decomposition was designed so that a user could not detect when the alphabetization was actually done. -> No other module need to be changed. 
+
