@@ -62,30 +62,30 @@ return 0 - Indicates successfull program termination.
 ### Q&A:
 
 Q1: What is main() ? 
-A: main is the function where execution of a C program begins.
+- A: main is the function where execution of a C program begins.
 
 Q2: Why do we write: int main() ?
-A: int specifies the function's return type.
+- A: int specifies the function's return type.
 main is its name.
 () contains its parameter declaration.
 
 Q3: What's the difference between main() and main(void) in C ?
-A: main() - doesn't specify what parameters the function accepts.
+- A: main() - doesn't specify what parameters the function accepts.
 main(void) - explicitly declares that the function accepts no paramaters.
 *prefer int main(void) in C*
 
 Q4: Why can't we just write: main() ?
-A: Becuase modern C requires an *explicit* return type.
+- A: Becuase modern C requires an *explicit* return type.
 Writing main() without int **IS NOT** valid standard C99 or later.
 
 Q5: What does return 0 mean?
-A: It tells the op system that the program terminated successfully
+- A: It tells the op system that the program terminated successfully
 
 Q6: Can we *omit* return 0?
-A: Yes! in C99 (1999) and later, reaching the closing brace of main automatically returns 0.
+- A: Yes! in C99 (1999) and later, reaching the closing brace of main automatically returns 0.
 
 Q7: Is this valid C?
-A: 
+- A: 
 ```c
 #include <stdio.h>
 int main(void) {
@@ -95,7 +95,7 @@ int main(void) {
 - Yes. it is valid C99 and later.
 
 Q8: What is the recommended version?
-A:
+- A:
 ```c
 #include <stdio.h>
 int main(void) {
