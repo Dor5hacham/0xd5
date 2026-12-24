@@ -1,30 +1,41 @@
-- Array:
-- Pointers:
-- Pointers conventions:
-- Calling conventions:
-- Module:
-- Pairs (Example):
-- Circular shift:
-  -> Circular shifter:
-- Space allocations:
-- Proponents:
-- PERT: [\BIBLE\PERT.MD]
-- A priori:
-- Heat map:
-- Isarithmic map:
-- Thematic map:
+# Array:
+# Pointers:
+# Pointers conventions:
+# Calling conventions:
+# Module:
+# Pairs (Example):
+# Circular shift:
+ -> Circular shifter:
+# Space allocations:
+# Proponents:
+# PERT: [\BIBLE\PERT.MD]
+# A priori:
+# Heat map:
+# Isarithmic map:
+# Thematic map:
 
-- Trivariate:
+# MVP (Minimum Viable Product): 
+
+A Minimum Viable Product is the simplest working version of a software product that has just enough core features to be usable by early users and test key assumptions.
+  1. Purpose: Validate demand, gather real user feedback, and reduce wasted engineering time and cost before building full features.
+  2. Process: Teams follow an iterative Build–Measure–Learn loop, releasing a basic version, tracking user behavior/metrics, and refining in future iterations.
+  3. How it differs from related terms:
+  - Proof of Concept (PoC): Tests whether a technical idea is feasible, usually internally rather than for end users.
+  - Prototype: Tests UI/UX flow, layout, or concepts early, often without full working functionality.
+
+# Trivariate:
+
   *Adjective*- Trivariate (Mathematics) having or involving exactly three variables.
   *Etymology*- Tri+variate
-  # Used:
-  1.Statistics & Modeling:
+
+  ## Used:
+  1. Statistics & Modeling:
    Analayizing three measurements or outcomes together for each observation (i.e. test scores across verbal, math, and spatial subtests.) [in repo context: \BIBLE\PERT.md]
 
-  2.Data visualization:
+  2. Data visualization:
    Plotting three related dimensions at once, Such as a ***trivariate choropleth*** / ***ternary diagram*** where three proportions add up to 100%
 
-- Choropleth map:
+# Choropleth map:
   'Area,region' + 'multitude' -> Is a type of statistical ***thematic map*** that uses pseudocolour, meaning color corresponding with an aggregate summary of geographic characteristic within spatial enumeration units, such as population densitiy or per-capita income.
   Choropleth maps provide an easy way to visualize how a variable varies across a geographic area or show the level of variability within a region.
   (A heatmap or isarithmic map is similar but uses regions drawn according to the pattern of the variable, rather than a priori geographic areas of choropleth maps).

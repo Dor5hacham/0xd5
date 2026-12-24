@@ -5,7 +5,7 @@ Status: draft
 # Intro:
 
 A lucid statement of the philosophy of modular programming can be be found in 1970 textbook on the design of system programs by Gothier&Pont:
-   "A well defined segmentation of the project efforts ensures system modularity. Each task forms a seperate distinc program module. At implementation time each module and it inputs and outputs are well defined, there is no confusion in the intended interface with other system modules. At checkout time the integrity of the module is tested independently; There are frew scheduling problems in synchronizing the completion of several tasks before checkout can being. Finally, The system is maintained in modular fashion; system errors and deficiencies can be traced to specific system modules, thus limiting the scope of detailed error searching."
+```A well defined segmentation of the project efforts ensures system modularity. Each task forms a seperate distinc program module. At implementation time each module and it inputs and outputs are well defined, there is no confusion in the intended interface with other system modules. At checkout time the integrity of the module is tested independently; There are frew scheduling problems in synchronizing the completion of several tasks before checkout can being. Finally, The system is maintained in modular fashion; system errors and deficiencies can be traced to specific system modules, thus limiting the scope of detailed error searching.```
 
 # Expected benefits of modular programming:
 
@@ -33,7 +33,7 @@ Quite different decisions are included for each alternative, but in all cases th
 
 # Comparison of the Two Modularizations.
 
-***General:***
+**General:**
 
 - Both schemes will work. - The first is quite conventional; The second has been used successfully in a class project [7] <!-- todo:replace [7] with a reference point --> 
 Both will reduce the programming to the relatively independent programming of a number of small & manageable programs.
@@ -46,8 +46,10 @@ The systems are substantially different even if identical in the runnable repres
 This is possible because the runnable representation are used for changing, documenting, understanding, etc. 
 The two system will not be identical in those other representations.
 
-***Changeability:***
-There are a number of design decisions which are questionable and likely to change under many circumstances. 
+**Changeability:**
+
+There are a number of design decisions which are questionable and likely to change under many circumstances.
+
    *Partial list:*
    1. Input format
    2. The decision to have all lines stored in core. (impractical to keep all lines in at any one time).
@@ -60,8 +62,10 @@ The same is true of the third change. In the first decomposition the format of t
 In the second decomposition the story is entirely different - Knowledge of the exact way that the lines are stored is entirely hidden from all but module.
    1. Any change in the manner of storage can be confined to that module! 
 In some version of this system there was an additional module in the decomposition [specified in [3] <!--todo:add reference point-->] was used within the line storage module. 
+
 -> This fact was completely invisible to the rest of the system.
 - The forth change is confined to be the circular shift module in the second decomposition, but in the first decomposition the alphabetizer and the output routines will also know of the change.
+
 - The fifth change will also prove difficult in the first decomposition. 
 The output module will expect the index to have been completed before it began.
 The alphabetizer module in the second decomposition was designed so that a user could not detect when the alphabetization was actually done. -> No other module need to be changed. 
