@@ -126,3 +126,124 @@ git push origin main
 - You can amend your latest commit, but be careful if it has already been shared.
 - Never rewrite shared history without understanding the consequences.
 - Git does not require a commit for every individual file.
+
+# Fetching and Pulling Changes
+
+# Git Fetch
+
+`git fetch` retrieves updates from a remote repository without integrating them into the current local branch.
+
+```powershell
+git fetch
+```
+
+Git fetch:
+1. Contacts the remote repository.
+2. Downloads new commits and Git objects.
+3. Updates remote-tracking references (e.g. `origin/main`).
+4. Does NOT automatically merge changes into the current local branch.
+
+# Git Pull
+
+`git pull` retrieves changes from a remote repository and integrates them into the current local branch.
+
+```powershell
+git pull
+```
+
+To specify the remote and branch:
+
+```powershell
+git pull origin main
+```
+
+By default, Git pull performs a fetch followed by an integration step. The integration may use a fast-forward or a merge, depending on the branch history and configuration. It can also be configured to rebase.
+
+# Fetch vs. Pull
+
+| Command | Purpose |
+|---|---|
+| `git fetch` | Retrieves remote updates without integrating them into the current branch. |
+| `git pull` | Retrieves remote updates and integrates them into the current branch. |
+| `git push` | Uploads local commits to a remote repository. |
+
+# Remote-tracking branches
+
+A remote-tracking branch represents the state of a branch on a remote repository as last retrieved by Git.
+
+Example:
+
+- `main` - Your local branch.
+- `origin/main` - Your local reference to the remote main branch.
+
+After running:
+
+```powershell
+git fetch
+```
+
+inspect differences between your local branch and the remote-tracking branch:
+
+```powershell
+git log main..origin/main --oneline
+```
+
+This displays commits present in `origin/main` but not in your local `main`.
+
+# Synchronizing Local Changes with GitHub
+
+Supposed you modify a file directly on GitHub through the web interface.
+
+Your remote repository now contains changes that your local repository does not have.
+
+To synchronize:
+
+```powershell
+1. Inspect the current repository state
+git status
+
+2. Retrieve remote updates
+git fetch origin
+
+3. Integrate remote changes
+git pull origin main
+
+4. Verify synchronization
+git status
+```
+
+If the working tree is clean and the pull succeeds, the local branch should contain the integrated remote changes.
+
+**Important:** If there are local uncommitted changes, inspect them before pulling. Git may refuse the operation or require you to resolve conflicts.
+
+# Merge Conflicts
+
+A merge conflict occurs when Git cannot automatically reconcile changes during an integration operation.
+
+> When this happens:
+
+1. Git identifies the conflicting files.
+2. Open the affected files.
+3. Review the conflicting changes.
+4. Decide how to combine or resolve them.
+5. Stage the resolved files.
+6. Complete the merge if Git requires it.
+
+Useful commands:
+
+```powershell
+git status
+git diff
+git add <file>
+```
+
+# Useful Commands
+
+| Command | Description |
+|---|---|
+| `git fetch` | Retrieves updates from the default remote. |
+| `git fetch origin` | Retrieves updates from `origin`. |
+| `git pull` | Fetches and integrates remote changes. |
+| `git pull origin main` | Integrates updates from `origin/main`. |
+| `git log main..origin/main --oneline` | Displays commits on `origin/main` not present on local `main`. |
+| `git status` | Displays the current repository state. |
