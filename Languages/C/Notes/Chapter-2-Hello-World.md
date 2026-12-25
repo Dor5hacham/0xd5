@@ -1,4 +1,4 @@
-# 1. Hello, World!
+# 2. Hello, World!
 
 The only way to learn a new programming language is by writing programs in it.
 
@@ -26,7 +26,9 @@ main()
 }
 ```
 
-## Why won't this code compile in modern C?
+> This code is intentionally incomplete and demonstrates syntax that is not valid in standard C99 and later.
+
+## 2.1 Why Won't This Code Compile in Modern C?
 
 **Important note:**
 
@@ -60,21 +62,21 @@ int main(void)
 }
 ```
 
-### Compilation and execution
+### 2.1.1 Compilation and Execution
 
-Compile:
+**Compile:**
 
 ```powershell
 gcc hello-world.c -o hello-world.exe
 ```
 
-Execute (PowerShell):
+**Execute (PowerShell):**
 
 ```powershell
 .\hello-world.exe
 ```
 
-Expected output:
+**Expected output:**
 
 ```text
 hello, world
@@ -82,7 +84,7 @@ hello, world
 
 ---
 
-# 2. C Knowledge
+## 2.2 C Knowledge
 
 Let's break down the function declaration:
 
@@ -90,7 +92,7 @@ Let's break down the function declaration:
 int main(void)
 ```
 
-### Components and meaning
+### 2.2.1 Components and Meaning
 
 | Component | Meaning |
 |---|---|
@@ -98,17 +100,17 @@ int main(void)
 | `main` | The program's entry-point function. |
 | `void` | Explicitly declares that the function accepts no parameters. |
 
-**Return statement:**
+### 2.2.2 Return Statement
 
 ```c
 return 0;
 ```
 
-Indicates successful program termination by returning status code `0` to the operating system.
+Indicates successful program termination by returning status code `0` to the execution environment.
 
 ---
 
-# 3. Q&A
+## 2.3 Q&A
 
 ### Q1: What is `main()`?
 
@@ -117,6 +119,7 @@ Indicates successful program termination by returning status code `0` to the ope
 ### Q2: Why do we write `int main()`?
 
 **A:**
+
 - `int` specifies the function's return type.
 - `main` is the function's name.
 - `()` contains its parameter list.
@@ -140,7 +143,7 @@ Writing `main()` without specifying `int` is not valid standard C99 or later.
 
 ### Q5: What does `return 0` mean?
 
-**A:** It tells the operating system that the program terminated successfully.
+**A:** It tells the execution environment that the program terminated successfully.
 
 ### Q6: Can we omit `return 0`?
 
