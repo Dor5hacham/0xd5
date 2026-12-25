@@ -106,7 +106,7 @@ git push origin main
 
 # Useful commit conventions
 
-<type>: <desc>
+```<type>: <desc>```
 
 | Type       | Purpose                                           |
 | ---------- | ------------------------------------------------- |
