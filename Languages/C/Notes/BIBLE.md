@@ -1,5 +1,6 @@
 C language bible: - Terminology:
-1. Fundamental Data Types
+
+**1. Fundamental Data Types**
 - char
 - signed char
 - unsigned char
@@ -23,17 +24,20 @@ C language bible: - Terminology:
 - long double
 - _Bool
 - void
-2. Type Modifiers
+
+**2. Type Modifiers**
 - signed
 - unsigned
 - short
 - long
-3. Type Qualifiers
+
+**3. Type Qualifiers**
 - const
 - volatile
 - restrict
 - _Atomic
-4. Derived Types
+
+**4. Derived Types**
 - Array
 - Pointer
 - Function Type
@@ -45,7 +49,8 @@ C language bible: - Terminology:
 - Function Returning Pointer
 - Multidimensional Array
 - Variable Length Array (VLA)
-5. User-Defined Types
+
+**5. User-Defined Types**
 - struct
 - union
 - enum
@@ -54,7 +59,8 @@ C language bible: - Terminology:
 - Union Member
 - Enumeration Constant
 - Type Alias
-6. Storage-Class Specifiers
+
+**6. Storage-Class Specifiers**
 - auto
 - register
 - static
@@ -62,10 +68,12 @@ C language bible: - Terminology:
 - typedef
 - _Thread_local
 - thread_local
-7. Function Specifiers
+
+**7. Function Specifiers**
 - inline
 - _Noreturn
-8. Operators
+
+**8. Operators**
 - Arithmetic Operators
 - Addition Operator (+)
 - Subtraction Operator (-)
@@ -100,7 +108,8 @@ C language bible: - Terminology:
 - Subscript Operator ([])
 - Function Call Operator (())
 - Type Cast Operator
-9. Control Flow
+
+**9. Control Flow**
 - if
 - else
 - switch
@@ -113,7 +122,8 @@ C language bible: - Terminology:
 - continue
 - goto
 - return
-10. C23 Additional Keywords
+
+**10. C23 Additional Keywords**
 - _Alignas
 - _Alignof
 - alignas
@@ -127,7 +137,8 @@ C language bible: - Terminology:
 - typeof
 - typeof_unqual
 - _BitInt
-11. Standard Library Types
+
+**11. Standard Library Types**
 - size_t
 - ptrdiff_t
 - wchar_t
@@ -148,34 +159,8 @@ C language bible: - Terminology:
 - uint_fastN_t
 - intmax_t
 - uintmax_t
-12. Standard Library Headers
-- <stdio.h>
-- <stdlib.h>
-- <string.h>
-- <stdint.h>
-- <stddef.h>
-- <stdbool.h>
-- <limits.h>
-- <float.h>
-- <math.h>
-- <ctype.h>
-- <time.h>
-- <assert.h>
-- <errno.h>
-- <signal.h>
-- <locale.h>
-- <setjmp.h>
-- <stdarg.h>
-- <wchar.h>
-- <wctype.h>
-- <inttypes.h>
-- <complex.h>
-- <fenv.h>
-- <stdalign.h>
-- <stdatomic.h>
-- <threads.h>
-- <uchar.h>
-13. Core Programming Concepts
+
+**12. Core Programming Concepts**
 - Identifier
 - Keyword
 - Variable
@@ -202,7 +187,8 @@ C language bible: - Terminology:
 - Undefined Behavior
 - Implementation-Defined Behavior
 - Unspecified Behavior
-14. Functions and Parameters
+
+**13. Functions and Parameters**
 - Function
 - Function Declaration
 - Function Definition
@@ -230,7 +216,8 @@ C language bible: - Terminology:
 - Command-Line Arguments
 - argc
 - argv
-15. Memory Management
+
+**14. Memory Management**
 - Stack
 - Heap
 - Static Storage
@@ -255,20 +242,8 @@ C language bible: - Terminology:
 - Memory Deallocation
 - Shallow Copy
 - Deep Copy
-16. Preprocessor Directives
-- #include
-- #define
-- #undef
-- #if
-- #ifdef
-- #ifndef
-- #elif
-- #else
-- #endif
-- #error
-- #pragma
-- #line
-17. Arrays and Strings
+
+**15. Arrays and Strings**
 - Array
 - Array Element
 - Array Index
@@ -285,7 +260,8 @@ C language bible: - Terminology:
 - String Concatenation
 - String Comparison
 - String Manipulation
-18. Pointers
+
+**16. Pointers**
 - Pointer
 - Pointer Variable
 - Pointer Declaration
@@ -305,50 +281,9 @@ C language bible: - Terminology:
 - Pointer Aliasing
 - Pointer Arithmetic
 - Pointer Compatibility
-19. Input and Output
-- Standard Input (stdin)
-- Standard Output (stdout)
-- Standard Error (stderr)
-- Formatted Input
-- Formatted Output
-- printf
-- scanf
-- getchar
-- putchar
-- fgets
-- puts
-- fputs
-- File Stream
-- File Pointer
-- File Opening
-- File Closing
-- File Reading
-- File Writing
-- File Position
-- End-of-File (EOF)
-20. Compilation and Build Process
-- Preprocessing
-- Compilation
-- Assembly
-- Linking
-- Executable
-- Object File
-- Source Code
-- Object Code
-- Machine Code
-- Compiler
 - Linker
-- Assembler
-- Static Library
-- Dynamic Library
-- Shared Library
-- Compiler Flags
-- Compiler Warning
-- Compiler Error
-- Debug Build
-- Release Build
-- Build System
-21. Additional Language Concepts
+
+**17. Additional Language Concepts**
 - Integer Promotion
 - Integer Conversion
 - Type Conversion
@@ -362,6 +297,7 @@ C language bible: - Terminology:
 - Evaluation Order
 - Integer Overflow
 - Floating-Point Precision
+- Floating-point values
 - Signedness
 - Alignment
 - Padding
