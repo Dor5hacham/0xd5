@@ -98,9 +98,11 @@ git push origin main
 # Before commiting
 
 1. Inspect changes: `git status`
-2. Review what changed: `git diff`
+2. Review what changed: 
+  - `git diff` - review uncommitted changes.
+  - `git show` - review the latest commit and the changes it introduced
 3. Stage intended files: `git add <file>`
-4. Review staged changes: `git diff --staged`
+4. Review staged changes: `git diff --staged` (Reviews changes that have been staged with `git add` but have not yet been committed)
 5. Commit: `git commit -m "desc of changes"
 6. Verification: `git log -1 --oneline`
 
