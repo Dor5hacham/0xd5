@@ -1,4 +1,4 @@
-## Design Decisions and Information Hiding
+# Design Decisions and Information Hiding
 
 ### 1. Circular Shift Module: An Example of Over-Specification
 
@@ -48,7 +48,7 @@ By assigning responsibility for generating the call to the person responsible fo
 
 #### 2.3 Control Block Formats
 
-The formats of control blocks used in queues in operating systems and similar programs must be hidden within a **Control Block Module**.
+The formats of control blocks used in queues in operating systems and similar programs must be hidden within a **control block module**.
 
 It is conventional to make such formats the interfaces between various modules.
 
