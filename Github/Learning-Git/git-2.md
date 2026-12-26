@@ -101,8 +101,10 @@ git push origin main
 2. Review what changed: 
   - `git diff` - review uncommitted changes.
   - `git show` - review the latest commit and the changes it introduced
+  (**Q:** Why `git diff` shows nothing? **A:** No remaining unstaged changes - Usually happens after `git commit`)
 3. Stage intended files: `git add <file>`
 4. Review staged changes: `git diff --staged` (Reviews changes that have been staged with `git add` but have not yet been committed)
+  (**Q:** Why `git diff --staged` shows nothing? **A:** becuase `git commit` takes the staged changes and recorded them in the repo)
 5. Commit: `git commit -m "desc of changes"
 6. Verification: `git log -1 --oneline`
 
