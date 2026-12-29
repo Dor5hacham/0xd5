@@ -1,0 +1,8 @@
+# ignore all exec file
+*.exe
+# ignore all object files
+*.o
+# ignore build folder
+/build/
+# ignore specific exec
+mychar.exe
