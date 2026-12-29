@@ -189,9 +189,43 @@ int main(void) {
 
 */
 
+/* the difference between %d and %i
+
+%d and %i behavior is different with scanf()
+
+%d assume base 10 while %i auto detects the base.
+
+%d takes an integer value as signed decimal integer
+i.e. it takes negative values along with positive values but values should be in decimal
+(if the input is in the octal format like 012 then %d will ignore 0 and take input as 12)
+
+%i takes an integer value as an integer value with decimal, hexadecimal, or octal type
+- To enter a value in hexadecimal format, the value should be provided by preceding "0x" to enter a value in value in octal format
+the value should be provided by preceding "0"
+
+Example:
+
+#include <stdio.h>
+int main(void) {
+  int a, b, c;
+
+  printf("Value of A in decimal:");
+  scanf("%d", &a);
+
+  printf("Value of b in octal format:");
+  scanf("%i", &b);
+
+  printf("Value of c in hexadecimal format:");
+  scanf("%i", &c);
+
+  printf("a = %i, b = %i, c = %i", a, b, c);
+  return 0;
+}
+  */
+
 /* Complete the implementation for PrintF fun */
 
 /* #include <stdio.h>
-int main(void) {
-  char ToPrint = ''
-} */
+int main(void) {}
+
+*/
