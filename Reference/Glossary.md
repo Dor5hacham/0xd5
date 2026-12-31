@@ -1,18 +1,40 @@
+
 # Array:
+
 # Pointers:
+
 # Pointers conventions:
+
 # Calling conventions:
+
 # Module:
+
 # Pairs (Example):
+
 # Circular shift:
-#   -> Circular shifter:
+
+##  -> Circular shifter:
+
 # Space allocations:
+
 # Proponents:
+
 # PERT: [\BIBLE\PERT.MD]
+
 # A priori:
+
 # Heat map:
+
 # Isarithmic map:
-# Thematic map:
+
+# Thematic map: 
+ 
+Type of map that portrays the geographic pattern of a particular subject matter (theme) in a geographic area.
+Mapping methods :
+Choropleth, Proportional point symbol, Cartogram, Isarithmic or isoline, Chorochromatic or area-class, Dot (A dot distribution map places small point symbols over a given space to indicate the distribution of a given phenomenon)
+, Flow (Flow maps are maps that use line symbols to portray movement or relationship between two or more places, such as air travel, monetary aid, or economic trade. The lines may be schematic straight lines or curves, or may represent the actual travel route.), Dasymetric. 
+
+[https://en.wikipedia.org/wiki/Thematic_map]
 
 # MVP (Minimum Viable Product):
 

@@ -312,3 +312,73 @@ C language bible: - Terminology:
 - Thread
 - Thread Safety
 - Data Race
+- Base-8 (Octal)
+- Base-16 (Hex)
+- Suffixes
+
+**18. Literals, Prefixes, and Suffixes**
+
+- Integer Literal
+- Floating-Point Literal
+- Character Literal
+- String Literal
+- Integer Literal Suffixes (U, L, LL, UL, ULL)
+- Floating-Point Literal Suffixes (f, F, l, L)
+- Character and String Prefixes (u8, u, U, L)
+- Octal Prefix (0)
+- Hexadecimal Prefix (0x, 0X)
+- Binary Prefix (0b, 0B)
+- Exponent Suffix (e, E, p, P)
+- Fixed-Width Integer Constant Macros (INTN_C, UINTN_C)
+
+**19. Format Specifiers and Formatted I/O**
+
+- Format Specifier
+- Conversion Specifier
+- Length Modifier (l, ll, L, z, h, hh)
+- Width Specifier
+- Precision Specifier
+- Format Flags (-, +, 0, #, space)
+- Escape Sequence
+- Literal Percent Escape (%%)
+- Character Specifier (%c)
+- String Specifier (%s)
+- Signed Integer Specifiers (%d, %i)
+- Unsigned Integer Specifier (%u)
+- Long Integer Specifiers (%ld, %li, %lu)
+- Long Long Integer Specifiers (%lld, %lli, %llu)
+- Floating-Point Specifiers (%f, %lf, %Lf)
+- Scientific Notation Specifiers (%e, %E)
+- Shortest Floating-Point Specifiers (%g, %G)
+- Octal Specifier (%o)
+- Hexadecimal Specifiers (%x, %X)
+- Pointer Specifier (%p)
+- Character Count Specifier (%n)
+- size_t Specifier (%zu)
+
+**20. Standard Input and Output Streams**
+
+- Standard Input (stdin)
+- Standard Output (stdout)
+- Standard Error (stderr)
+- End-of-File (EOF)
+- Input Buffer
+- Buffer Flushing
+- printf()
+- scanf()
+- getchar()
+- putchar()
+- fgets()
+- puts()
+
+**21. Data Models, Bit Widths, and Limits**
+
+- Bit Width
+- Byte Size
+- Data Model
+- ILP32 (32-Bit Data Model)
+- LLP64 (64-Bit Windows Data Model)
+- LP64 (64-Bit Unix/Linux/macOS Data Model)
+- Integer Limits (<limits.h>)
+- Floating-Point Limits (<float.h>)
+- Compile-Time Evaluation
