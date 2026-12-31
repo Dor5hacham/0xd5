@@ -378,3 +378,22 @@ int main(void) {
 
   return 0;
 }
+
+// TODO: add why C needs suffixes here and polish explanation
+/* Basic not completed:
+When a raw number written directly into the source code (called an integer literal), the compiler has to assign it a data type before putting it into your variable:
+1. Without U (3000000000): By default, C assumes a plain decimal number is a signed int. However, a standard 32-bit signed int maxes out at 2,147,483,647 (~2.14 billion). Since 3 billion is too big for a signed int, the compiler either promotes it behind the scenes or triggers a compiler warning (e.g., "integer constant is too large for its type" on strict/older C standards).
+2. With U (3000000000U): You explicitly tell the compiler, "Do not treat this as a signed int—treat it as an unsigned int (which holds up to 4,294,967,295)."
+
+All the Suffixes Used in this Program
+
+used the exact same pattern across Groups B and C to match each raw number to its variable type:
+• U (3000000000U) → unsigned int
+• L (-1500000L) → long (or long double when attached to a decimal like 2.718...L)
+• UL (4000000000UL) → unsigned long
+• LL (-9000000000000000000LL) → long long
+• ULL (18000000000000000000ULL) → unsigned long long
+• f (12.5f) → float
+(without f, C treats 12.5 as a double by default)
+(Note: Lowercase u works identically to uppercase U, though uppercase U and L are preferred in C because lowercase l looks too much like the number 1.)
+*/
